@@ -1,0 +1,8 @@
+[project]
+name = "sportfit"
+version = "1.0.0"
+dependencies = ["flet==0.28.3"]
+
+[tool.flet]
+product = "Sport Fit"
+org = "com.example"
